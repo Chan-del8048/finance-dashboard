@@ -10,3 +10,10 @@ Charts, pie charts , line graphs , month selector
 Python,Streamlit,Pandas,Plotly.
 
 ![Dashboard](dashboard1.png.png)
+
+##Version History-
+### v1: Sample Data Dashboard (app.py)
+ -Data comes from CSV file (typed manually) 
+ -Limitations: Static data (appropriate for small businesses, startups.
+### v2: Live Stock Dashboard (app_live.py)
+  -Real-time stock display using yfinance.
